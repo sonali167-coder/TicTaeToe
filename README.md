@@ -1,12 +1,23 @@
-# React + Vite
+Tic-Tac-Toe 🎮
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple Tic-Tac-Toe game built using **React**. Play as "X" and "O" with alternating turns, and the game will declare a winner once a player wins.
 
-Currently, two official plugins are available:
+Features
+- React-based interactive UI
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Alternating turns between X and O
 
-## Expanding the ESLint configuration
+- Win detection with congratulatory message
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Reset button to restart the game
+
+- DOM manipulation using useRef for direct access to elements
+
+- Simple game logic with state management
+
+
+Demo
+
+<img width="1919" height="914" alt="image" src="https://github.com/user-attachments/assets/001685b1-f9b5-4312-8cb8-553a9128be93" />
+
+
